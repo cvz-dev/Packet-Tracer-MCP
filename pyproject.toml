@@ -1,0 +1,12 @@
+[project]
+name = "pt-mcp"
+version = "0.1.0"
+description = "Servidor MCP para automatizar topologias en Cisco Packet Tracer desde Claude Code"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.135.2",
+    "mcp>=1.26.0",
+    "requests>=2.32.5",
+    "uvicorn>=0.42.0",
+]

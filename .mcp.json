@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "packet-tracer": {
+      "command": "uv",
+      "args": [
+        "run",
+        "python",
+        "mcp_server.py"
+      ]
+    }
+  }
+}
